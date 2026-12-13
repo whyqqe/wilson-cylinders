@@ -7,11 +7,10 @@ import Mathlib.Tactic.Ring
 
 /-! Scalar parts of Sections 3, 5 and 6 of `WilsonCylinders.tex`.
 
-The twisted determinant already uses the three adjoint eigenphases. The finite
-momentum result below handles the resulting real factors and their endpoint
-maximizers. The pressure-location theorem takes the two pressure error bounds
-and a supporting line as inputs. It makes no assertion about their existence
-for the Wilson integral.
+The twisted determinant uses the three adjoint eigenphases. The finite
+momentum result handles the resulting real factors and their endpoint
+maximizers. Applying the pressure-location theorem to the Wilson integral
+requires two pressure error bounds and a supporting line.
 -/
 
 namespace Wilson.Thermal

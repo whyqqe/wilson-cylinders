@@ -180,7 +180,7 @@ lemma exists_slabMultiplier_band (s : ℝ) {ζ : ℝ} (hζ : 0 < ζ) :
 `M * J` after compression, and the weight of each direction is bounded by `M`. The scalar
 trace lower bound here is the one after subtracting the contribution of discarded probes. -/
 theorem count_moving_band_of_retained_trace (energy weight : ι → ℝ) (s : ℝ)
-    {d M J : ℝ} (hs : 4 ≤ s) (hd : 0 < d) (hM : 0 < M)
+    {d M J : ℝ} (hd : 0 < d) (hM : 0 < M)
     (he : ∀ i, 0 ≤ energy i) (hw : ∀ i, 0 ≤ weight i)
     (hmax : ∀ i, weight i ≤ M) (htotal : ∑ i, weight i ≤ M * J)
     (htrace : 3 * d * J / 8 ≤ ∑ i, slabMultiplier s (energy i) * weight i) :
@@ -224,5 +224,6 @@ theorem exceptional_count_le {C α J : ℝ} (card : ℕ) (eigenvalue : Fin card 
   nlinarith
 
 end Wilson.Spectrum
+
 
 
